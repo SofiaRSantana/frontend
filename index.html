@@ -400,13 +400,13 @@
         function showResult(data, n1, n2) {
             switchPage('page-result');
 
-            fetch("http://localhost:5000/save-result", {
+            fetch("https://love-tester-api.onrender.com/save-result", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                device_id: getDeviceId(),
+                device_id: "1",
                 name1: n1,
                 gender1: genderP1,
                 name2: n2,
